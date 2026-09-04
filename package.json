@@ -1,0 +1,13 @@
+{
+  "name": "sonarr-ai-connect",
+  "version": "1.0.0",
+  "description": "Sonarr AI Connect — TV series PVR tools: series CRUD, lookup, episodes, quality profiles, root folders, search commands, queue, calendar, system status. Servio Protocol sidecar over the Sonarr REST API v3 (X-Api-Key).",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "keywords": ["sonarr", "tv", "series", "pvr", "media", "ai", "mcp", "servio"],
+  "author": "Gold Technology",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/chgold/sonarr-ai-connect.git" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "node-fetch": "^2.7.0" }
+}
