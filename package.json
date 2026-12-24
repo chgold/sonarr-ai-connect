@@ -1,13 +1,19 @@
 {
   "name": "sonarr-ai-connect",
-  "version": "1.0.0",
-  "description": "Sonarr AI Connect — TV series PVR tools: series CRUD, lookup, episodes, quality profiles, root folders, search commands, queue, calendar, system status. Servio Protocol sidecar over the Sonarr REST API v3 (X-Api-Key).",
+  "version": "2.0.0",
+  "description": "Sonarr AI Connect — Goldnat Servio sidecar for Sonarr (TV series PVR): read-only tools over its REST API v3 (series, episodes, files, calendar, wanted, queue, history, quality profiles, tags). OAuth 2 + PKCE via servio-sidecar-kit.",
   "main": "src/index.js",
-  "scripts": { "start": "node src/index.js" },
-  "keywords": ["sonarr", "tv", "series", "pvr", "media", "ai", "mcp", "servio"],
-  "author": "Gold Technology",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["servio", "ai-connect", "sonarr", "tv", "pvr", "media", "mcp"],
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/chgold/sonarr-ai-connect.git" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^2.7.0"
+  },
+  "author": "Gold Technology",
   "engines": { "node": ">=18" },
-  "dependencies": { "express": "^4.19.2", "node-fetch": "^2.7.0" }
+  "repository": { "type": "git", "url": "https://github.com/chgold/sonarr-ai-connect.git" }
 }
